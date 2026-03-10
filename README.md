@@ -1,44 +1,26 @@
-# utasks
+uTasks - Livrable 1
+Application web développée avec Vue 3 et Vite permettant de gérer des tableaux de tâches (boards), des listes et des cartes.
 
-This template should help get you started developing with Vue 3 in Vite.
+prérequis
+git
+Node.js (version LTS recommandée)
 
-## Recommended IDE Setup
-
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+Lancer l'application
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
-```
+Ouvrir http://localhost:5173
 
-### Compile and Minify for Production
+API utilisée
+https://utasks-026af75f15a3.herokuapp.com
 
-```sh
-npm run build
-```
+Petit guide rapide pour les correcteurs
+Accueil /login : connexion à l'application.
+Boards /boards : affichage des tableaux de l’utilisateur et possibilité d’en créer.
+Board /boards/:id : affichage d’un tableau avec ses listes et ses cartes.
+Création de listes : bouton Create List dans un tableau.
+Création de cartes : champ Add Card dans chaque liste.
+Modification et suppression : boutons Edit et Delete disponibles sur les éléments.
 
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
+Notes importantes
+L’application communique avec l’API fournie par le cours via fetch.
+L’interface est développée avec Vue 3 et Vite et fonctionne dans un navigateur moderne.
